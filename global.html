@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Martz - B2B Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="global.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-links">
+                <a href="#"><i class="fas fa-question-circle"></i> Help Center</a>
+                <a href="#"><i class="fas fa-user-tie"></i> Become a Supplier</a>
+                <a href="#"><i class="fas fa-mobile-alt"></i> Download App</a>
+            </div>
+            <div class="auth-links">
+                <a href="#" id="signInBtn"><i class="fas fa-sign-in-alt"></i> Sign In</a>
+                <a href="#" id="joinFreeBtn"><i class="fas fa-user-plus"></i> Join Free</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <!-- Main Logo -->
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUwIiBoZWlnaHQ9IjUwIiB2aWV3Qm94PSIwIDAgMTUwIDUwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTUwIiBoZWlnaHQ9IjUwIiByeD0iOCIgZmlsbD0iIzFFNTI3NiIvPgo8cGF0aCBkPSJNMjAgMTVIMTMwVjM1SDIwVjE1WiIgZmlsbD0id2hpdGUiIGZpbGwtb3BhY2l0eT0iMC4xIi8+CjxjaXJjbGUgY3g9IjQwIiBjeT0iMjUiIHI9IjgiIGZpbGw9IiNGRjZBMDAiLz4KPHRleHQgeD0iNTUiIHk9IjI5IiBmaWxsPSIjRkZGRkZGIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5HPC90ZXh0Pgo8dGV4dCB4PSI2NSIgeT0iMjkiIGZpbGw9IiNGRjZBMDAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiPk1hcnR6PC90ZXh0Pgo8L3N2Zz4=" alt="Global Martz Logo">
+                    <h1>Global<span>Martz</span></h1>
+                </div>
+                <div class="search-container">
+                    <div class="search-box">
+                        <div class="search-category" id="searchCategory">
+                            <span id="selectedCategory">All Categories</span> <i class="fas fa-chevron-down"></i>
+                            <div class="category-dropdown">
+                                <div class="category-option active" data-category="all">
+                                    <i class="fas fa-th-large"></i>
+                                    <span>All Categories</span>
+                                </div>
+                                <div class="category-option" data-category="electronics">
+                                    <i class="fas fa-laptop"></i>
+                                    <span>Electronics</span>
+                                </div>
+                                <div class="category-option" data-category="machinery">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Machinery</span>
+                                </div>
+                                <div class="category-option" data-category="home-garden">
+                                    <i class="fas fa-home"></i>
+                                    <span>Home & Garden</span>
+                                </div>
+                                <div class="category-option" data-category="automotive">
+                                    <i class="fas fa-car"></i>
+                                    <span>Automotive</span>
+                                </div>
+                                <div class="category-option" data-category="sports">
+                                    <i class="fas fa-football-ball"></i>
+                                    <span>Sports & Entertainment</span>
+                                </div>
+                                <div class="category-option" data-category="tools">
+                                    <i class="fas fa-tools"></i>
+                                    <span>Tools & Hardware</span>
+                                </div>
+                                <div class="category-option" data-category="apparel">
+                                    <i class="fas fa-tshirt"></i>
+                                    <span>Apparel</span>
+                                </div>
+                                <div class="category-option" data-category="health">
+                                    <i class="fas fa-heartbeat"></i>
+                                    <span>Health & Beauty</span>
+                                </div>
+                            </div>
+                        </div>
+                        <input type="text" class="search-input" id="searchInput" placeholder="What are you looking for...">
+                        <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <div class="action-item account-dropdown" id="accountDropdown">
+                        <i class="fas fa-user"></i>
+                        <span>Account</span>
+                        <div class="dropdown-content">
+                            <div class="dropdown-header">
+                                <div class="user-avatar" id="userAvatar">JD</div>
+                                <div class="user-info">
+                                    <h4 id="userName">John Doe</h4>
+                                    <p id="userEmail">john.doe@example.com</p>
+                                </div>
+                            </div>
+                            <div class="dropdown-links">
+                                <a href="#" class="dropdown-link">
+                                    <i class="fas fa-user-circle"></i>
+                                    <span>My Profile</span>
+                                </a>
+                                <a href="#" class="dropdown-link">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>My Orders</span>
+                                </a>
+                                <a href="#" class="dropdown-link">
+                                    <i class="fas fa-cog"></i>
+                                    <span>Account Settings</span>
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <a href="#" class="dropdown-link" id="logoutBtn">
+                                    <i class="fas fa-sign-out-alt"></i>
+                                    <span>Logout</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation with Logo and Notification Badge -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-container">
+                <!-- Company Logo in Navigation -->
+                <div class="nav-logo">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0iI0ZGNkEwMCIvPgo8cGF0aCBkPSJNMTAgMTBIMzBWMzBIMTBWMTBaIiBmaWxsPSJ3aGl0ZSIvPgo8dGV4dCB4PSIxMyIgeT0iMjUiIGZpbGw9IiNGRjZBMDAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPkc8L3RleHQ+Cjwvc3ZnPg==" alt="GM Logo">
+                    <span>Global <small>Martz</small></span>
+                </div>
+                
+                <div class="nav-item active" data-category="all">All Categories</div>
+                <div class="nav-item" data-category="electronics">Electronics</div>
+                <div class="nav-item" data-category="machinery">Machinery</div>
+                <div class="nav-item" data-category="home-garden">Home & Garden</div>
+                <div class="nav-item" data-category="automotive">Automotive</div>
+                <div class="nav-item" data-category="sports">Sports & Entertainment</div>
+                <div class="nav-item" data-category="tools">Tools & Hardware</div>
+            </div>
+            <div class="nav-notification">
+                <div class="nav-bell" id="navBell">
+                    <i class="fas fa-bell"></i>
+                    <div class="notification-badge" id="notificationBadge">3</div>
+                    <div class="notification-dropdown">
+                        <div class="notification-header">
+                            <h3>Notifications</h3>
+                            <button class="mark-read" id="markAllRead">Mark all as read</button>
+                        </div>
+                        <div class="notification-list" id="notificationList">
+                            <!-- Notifications will be loaded by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Alibaba-style Background -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Source from Quality Suppliers Worldwide</h2>
+                    <p>Find manufacturers, suppliers, exporters, and importers on the world's largest B2B marketplace. Connect with verified businesses from 190+ countries.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">Start Sourcing Now</button>
+                        <button class="btn btn-outline">Become a Supplier</button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">2M+</div>
+                            <div class="stat-label">Active Buyers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">150K+</div>
+                            <div class="stat-label">Verified Suppliers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10M+</div>
+                            <div class="stat-label">Products</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">190+</div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Category Section -->
+    <section class="category-section">
+        <div class="container">
+            <h2 class="section-title">Browse All Categories</h2>
+            <div class="category-grid" id="categoryGrid">
+                <!-- Categories will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Solutions Section -->
+    <section class="business-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Business Solutions</h2>
+            <div class="business-grid">
+                <div class="business-card">
+                    <div class="business-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="business-title">Trade Assurance</h3>
+                    <p class="business-desc">Your order is protected from payment to delivery</p>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+                <div class="business-card">
+                    <div class="business-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="business-title">Logistics</h3>
+                    <p class="business-desc">Sea, air & land shipping with full tracking</p>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+                <div class="business-card">
+                    <div class="business-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 class="business-title">Inspection</h3>
+                    <p class="business-desc">Third-party quality inspection services</p>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="trust-title">Verified Suppliers</h3>
+                    <p class="trust-desc">All suppliers are verified for authenticity</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="trust-title">Global Reach</h3>
+                    <p class="trust-desc">Connect with suppliers from 190+ countries</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="trust-title">24/7 Support</h3>
+                    <p class="trust-desc">Dedicated customer service team</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="trust-title">Market Insights</h3>
+                    <p class="trust-desc">Access to real-time market trends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Buyer Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Report IPR Infringement</a></li>
+                        <li><a href="#">Dispute Resolution</a></li>
+                        <li><a href="#">Inspection Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Supplier Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Supplier Membership</a></li>
+                        <li><a href="#">Learning Center</a></li>
+                        <li><a href="#">Trade Assurance</a></li>
+                        <li><a href="#">Logistics Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Global Martz</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Stay Connected</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Global Martz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLoginModal"><i class="fas fa-times"></i></button>
+            <h2 class="modal-title">Sign In to Global Martz</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" class="form-control" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="#" id="switchToSignup">Sign Up</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeSignupModal"><i class="fas fa-times"></i></button>
+            <h2 class="modal-title">Join Global Martz</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" class="form-control" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" class="form-control" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupCompany">Company Name</label>
+                    <input type="text" id="signupCompany" class="form-control" placeholder="Enter your company name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPhone">Phone Number</label>
+                    <input type="tel" id="signupPhone" class="form-control" placeholder="Enter your phone number" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+                <div class="form-footer">
+                    <p>Already have an account? <a href="#" id="switchToLogin">Sign In</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="global.js"></script>
+</body>
+</html>
